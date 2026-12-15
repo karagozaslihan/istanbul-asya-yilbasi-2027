@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Yılbaşı gizli çekiliş</title>
+<style>
+:root{
+  --primary:#be2bbb; --primary-hover:#9f1f9d; --primary-soft:#fbeafa; --indigo:#2f2a6b;
+  --bg:#faf9f8; --card:#ffffff; --text:#2b2523; --muted:#6f6663; --border:#d9d4d1; --field:#8a817d; --danger:#b3261e;
+  --font:"BMS Humanity","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.55}
+.page{max-width:1040px;margin:0 auto;padding:64px 24px;display:flex;flex-direction:column;gap:48px}
+.overline{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h1{margin:12px 0 0;font-size:clamp(36px,6vw,56px);line-height:1.1;font-weight:700;letter-spacing:-.02em}
+.grid{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+.side{flex:1 1 300px;max-width:440px;display:flex;flex-direction:column;gap:32px}
+.main{flex:1 1 380px;max-width:520px;min-width:0}
+.lead{margin:0;font-size:18px}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px}
+.steps li{display:flex;gap:16px;align-items:flex-start}
+.num{flex:0 0 32px;width:32px;height:32px;border-radius:50%;background:var(--primary-soft);font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps li[aria-current="step"] .num{background:var(--primary);color:#fff}
+.steps b{display:block}
+.steps span.d{display:block;font-size:14px;color:var(--muted)}
+.meta{display:flex;flex-direction:column;gap:8px;padding-top:24px;border-top:1px solid var(--border);font-size:14px}
+.meta div{display:flex;justify-content:space-between;gap:16px}
+.meta span:first-child{color:var(--muted)}
+.meta span:last-child{font-weight:600}
+.card{padding:32px;border-radius:12px;border:1px solid #e7e3e1;background:var(--card);box-shadow:0 4px 12px rgba(43,37,35,.10)}
+.view{display:flex;flex-direction:column;gap:24px}
+.view[hidden]{display:none}
+h2{margin:0;font-size:28px;line-height:1.2;font-weight:700;letter-spacing:-.01em}
+.sub{margin:8px 0 0;font-size:14px;color:var(--muted)}
+.names{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+button{font:inherit;font-size:16px;font-weight:600;height:48px;padding:0 22px;border-radius:999px;cursor:pointer;border:1px solid var(--primary)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.btn-outline{background:transparent;color:var(--primary);width:100%}
+.btn-outline:hover{background:var(--primary-soft)}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-hover)}
+.btn-primary:disabled{opacity:.45;cursor:not-allowed}
+.btn-ghost{background:transparent;color:var(--primary);border-color:transparent}
+.btn-ghost:hover{background:var(--primary-soft)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+label{font-size:14px;font-weight:600;color:var(--muted)}
+input{width:100%;height:48px;padding:0 16px;border-radius:8px;border:1px solid var(--field);background:#fff;color:var(--text);font:inherit;font-size:20px;letter-spacing:.3em}
+.field{display:flex;flex-direction:column;gap:8px}
+.err{font-size:14px;font-weight:600;color:var(--danger)}
+.err:empty{display:none}
+.reveal{padding:32px 24px;border-radius:12px;background:var(--primary-soft);display:flex;flex-direction:column;gap:16px}
+.reveal .who{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.reveal .target{font-size:clamp(36px,8vw,52px);line-height:1.1;font-weight:700;letter-spacing:-.02em;color:var(--primary);word-break:break-word}
+.note{margin:0;font-size:14px;color:var(--muted)}
+.fatal{padding:24px;border-radius:12px;border:1px solid var(--danger);color:var(--danger);font-weight:600}
+@media (max-width:640px){.page{padding:40px 16px;gap:32px}.card{padding:24px}.grid{gap:32px}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="overline">Yılbaşı 2027 · İstanbul Asya ekibi</div>
+    <h1>Gizli hediye çekilişi</h1>
+  </header>
+
+  <div class="grid">
+    <aside class="side">
+      <svg width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="Kurdeleli hediye paketi">
+        <ellipse cx="80" cy="146" rx="52" ry="7" fill="#fbeafa"/>
+        <rect x="28" y="70" width="104" height="72" rx="6" fill="#be2bbb"/>
+        <rect x="20" y="52" width="120" height="26" rx="6" fill="#9f1f9d"/>
+        <rect x="72" y="52" width="16" height="90" fill="#2f2a6b"/>
+        <path d="M80 52 C60 14 24 20 40 44 C48 54 70 54 80 52 Z" fill="#2f2a6b"/>
+        <path d="M80 52 C100 14 136 20 120 44 C112 54 90 54 80 52 Z" fill="#2f2a6b"/>
+        <circle cx="80" cy="50" r="9" fill="#fbeafa"/>
+      </svg>
+      <p class="lead">Herkes kendi adını seçer, sana özel kodunu girer ve hediye vereceği kişiyi yalnızca kendi ekranında görür. Kimse kendini çekmez.</p>
+      <ol class="steps" id="steps">
+        <li data-step="1" aria-current="step"><div class="num">1</div><div><b>Adını seç</b><span class="d">Listeden kendi adına dokun.</span></div></li>
+        <li data-step="2"><div class="num">2</div><div><b>Kodunu gir</b><span class="d">Sana özel gönderilen 6 haneli kodu yaz.</span></div></li>
+        <li data-step="3"><div class="num">3</div><div><b>Eşini gör, kimseye söyleme</b><span class="d">İstediğin zaman aynı kodla tekrar bakabilirsin.</span></div></li>
+      </ol>
+      <div class="meta">
+        <div><span>Katılımcı</span><span id="count">-</span></div>
+        <div><span>Bütçe</span><span>[BÜTÇE] TL</span></div>
+        <div><span>Hediye günü</span><span>[TARİH]</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="card" id="card">
+        <section class="view" id="view-1" aria-labelledby="h-1">
+          <div><h2 id="h-1">Önce sen kimsin?</h2><p class="sub">Adını seç. Ekrana başkası bakmıyorken devam et.</p></div>
+          <div class="names" id="names"></div>
+        </section>
+
+        <section class="view" id="view-2" aria-labelledby="h-2" hidden>
+          <div><h2 id="h-2">Merhaba, <span id="who2"></span></h2><p class="sub">Sana özel gönderilen 6 haneli kodu gir. Ekrana kimsenin bakmadığından emin ol.</p></div>
+          <form id="form" class="view" autocomplete="off" novalidate>
+            <div class="field">
+              <label for="code">Kişisel kod</label>
+              <input id="code" name="code" type="password" inputmode="numeric" autocomplete="off" maxlength="6" aria-describedby="err">
+              <div class="err" id="err" role="alert"></div>
+            </div>
+            <div class="row">
+              <button type="submit" class="btn-primary" id="show" disabled>Göster</button>
+              <button type="button" class="btn-ghost" id="notme">Ben değilim</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="view" id="view-3" aria-labelledby="h-3" hidden>
+          <div class="reveal" aria-live="polite">
+            <div class="who" id="h-3"><span id="who3"></span>, hediye vereceğin kişi</div>
+            <div class="target" id="target"></div>
+          </div>
+          <p class="note">Bu bilgiyi kimseyle paylaşma. İşin bitince başa dön; sonraki kişi kendi adını seçsin. Ekran 60 saniye sonra kendiliğinden kapanır.</p>
+          <div class="row"><button type="button" class="btn-outline" id="reset" style="width:auto">Ekranı kapat ve başa dön</button></div>
+        </section>
+
+        <div class="fatal" id="fatal" role="alert" hidden></div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script id="cekilis-data" type="application/json">{"v":1,"cipher":"AES-256-GCM","kdf":{"name":"PBKDF2","hash":"SHA-256","iterations":200000},"participants":[{"name":"Aslıhan","salt":"edwC+QwjMxcOEvOERz9T7w==","iv":"Zw3P/cwcL9Y62SEi","ct":"dXiFplLgDdgCg9PDCSygrQEp3oB7wRs="},{"name":"Akın","salt":"8z9lGir1PHzSbUVUTbyGEQ==","iv":"zSS5Unt13jj6PSIx","ct":"OOKZCJ2ZaVFOwl6F7em3ituNpr66"},{"name":"İpek","salt":"aJ3a0Ok8Zuil1W3Hbmn7/A==","iv":"hoaN7UgmmmdxyXAn","ct":"A0BjrsK8dcUEiz/oM5ZBfEpiPypP"},{"name":"Merve","salt":"HSXL0TR5AYLZ63uuk0I8tg==","iv":"7/lYbivWLA+IEOZA","ct":"q7POVU1gEHM3tYZHiB+TaflSUi3qYA=="},{"name":"Gökay","salt":"AbWmhs1yve9gBimTzwjHPA==","iv":"zWGdSDMcbJr+1vDl","ct":"IqiarXlWNcozKYuL7om2Vad8qVk="},{"name":"Gül","salt":"vqrJ86XgYC5usONo6zEAow==","iv":"ZIz27EaLvXxCNHgX","ct":"19gPRdj124VbDxBNZSXCnT1+GS6T2Q=="},{"name":"Cumhur","salt":"+RDC5esFyWRdGrcAR85/OA==","iv":"iplKR9aaKI3EKKR6","ct":"csAcOcumoulPhk89OvdfDC5rSuWkWg=="},{"name":"Metehan","salt":"bK+Rzg8lYpIrM5JrGFWWAQ==","iv":"cP6L352kcYFDSE4V","ct":"fZ66H9o+tC4IbdK3yQ3brT+HWS8+"},{"name":"Serdar","salt":"u7IkerYTAh+gYrwbl2nN6g==","iv":"Vq9CJFNdHRvc6HEt","ct":"LHdqXwZUIjy7YO+b8rlyCZtCgTVDYq0n"}]}</script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var enc = new TextEncoder(), dec = new TextDecoder();
+  var data = null, current = null, autoClose = null;
+
+  function fatal(msg) {
+    ['view-1', 'view-2', 'view-3'].forEach(function (v) { $(v).hidden = true; });
+    var f = $('fatal'); f.textContent = msg; f.hidden = false;
+  }
+
+  function b64d(s) {
+    var bin = atob(s), a = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i);
+    return a;
+  }
+
+  function loadData() {
+    var raw = $('cekilis-data').textContent.trim();
+    if (!raw || raw === ('__SEALED' + '_DATA__')) {
+      throw new Error('Bu sayfaya çekiliş verisi gömülmemiş. Yönetici sayfasından indirilen katılımcı dosyasını kullan.');
+    }
+    var d = JSON.parse(raw);
+    if (!d || d.v !== 1 || !Array.isArray(d.participants) || !d.participants.length || !d.kdf || !d.kdf.iterations) {
+      throw new Error('Çekiliş verisi geçersiz. Yönetici sayfasından yeniden üretip dosyayı yeniden indir.');
+    }
+    return d;
+  }
+
+  function showStep(n) {
+    [1, 2, 3].forEach(function (i) { $('view-' + i).hidden = (i !== n); });
+    var items = document.querySelectorAll('#steps li');
+    for (var k = 0; k < items.length; k++) {
+      if (Number(items[k].getAttribute('data-step')) === n) items[k].setAttribute('aria-current', 'step');
+      else items[k].removeAttribute('aria-current');
+    }
+  }
+
+  function reset() {
+    clearTimeout(autoClose);
+    current = null;
+    $('code').value = ''; $('err').textContent = ''; $('show').disabled = true;
+    $('who2').textContent = ''; $('who3').textContent = ''; $('target').textContent = '';
+    showStep(1);
+  }
+
+  async function decrypt(p, code) {
+    var base = await crypto.subtle.importKey('raw', enc.encode(code), 'PBKDF2', false, ['deriveKey']);
+    var key = await crypto.subtle.deriveKey(
+      { name: 'PBKDF2', salt: b64d(p.salt), iterations: data.kdf.iterations, hash: 'SHA-256' },
+      base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    var pt = await crypto.subtle.decrypt(
+      { name: 'AES-GCM', iv: b64d(p.iv), additionalData: enc.encode(p.name) }, key, b64d(p.ct));
+    return dec.decode(pt);
+  }
+
+  function init() {
+    if (!window.crypto || !crypto.subtle) {
+      return fatal('Bu tarayıcı şifre çözmeyi desteklemiyor ya da sayfa güvenli bağlantıda değil. Sayfayı HTTPS adresinden (ör. GitHub Pages) aç.');
+    }
+    try { data = loadData(); } catch (e) { return fatal(e.message); }
+
+    $('count').textContent = data.participants.length + ' kişi';
+    var box = $('names');
+    data.participants.forEach(function (p) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'btn-outline'; b.textContent = p.name;
+      b.addEventListener('click', function () {
+        current = p;
+        $('who2').textContent = p.name;
+        $('code').value = ''; $('err').textContent = ''; $('show').disabled = true;
+        showStep(2);
+        $('code').focus();
+      });
+      box.appendChild(b);
+    });
+
+    $('code').addEventListener('input', function (e) {
+      e.target.value = e.target.value.replace(/\D/g, '').slice(0, 6);
+      $('err').textContent = '';
+      $('show').disabled = e.target.value.length !== 6;
+    });
+
+    $('notme').addEventListener('click', reset);
+    $('reset').addEventListener('click', reset);
+
+    $('form').addEventListener('submit', async function (e) {
+      e.preventDefault();
+      var code = $('code').value;
+      if (!current) return reset();
+      if (code.length !== 6) { $('err').textContent = 'Kod 6 haneli olmalı.'; return; }
+      var btn = $('show'); btn.disabled = true; btn.textContent = 'Kontrol ediliyor…';
+      try {
+        var target = await decrypt(current, code);
+        $('who3').textContent = current.name;
+        $('target').textContent = target;
+        $('code').value = '';
+        showStep(3);
+        clearTimeout(autoClose);
+        autoClose = setTimeout(reset, 60000);
+      } catch (err) {
+        $('err').textContent = (err && err.name === 'OperationError')
+          ? 'Kod yanlış ya da bu isme ait değil. Kodu kontrol edip tekrar dene.'
+          : 'Kod doğrulanamadı. Sayfayı HTTPS üzerinden açtığından emin ol ve tekrar dene.';
+      } finally {
+        btn.textContent = 'Göster';
+        btn.disabled = $('code').value.length !== 6;
+      }
+    });
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
